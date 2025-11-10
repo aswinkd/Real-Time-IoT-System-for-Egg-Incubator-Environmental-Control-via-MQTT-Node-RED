@@ -1,0 +1,14 @@
+
+[env:esp32dev]
+platform = espressif32
+board = esp32dev          ; or whatever board you chose
+framework = arduino
+monitor_speed = 115200
+upload_speed = 921600
+
+lib_deps =
+    adafruit/Adafruit Unified Sensor @ ^1.1
+    adafruit/DHT sensor library @ ^1.4
+    adafruit/Adafruit NeoPixel @ ^1.10
+    knolleary/PubSubClient @ ^2.8
+    arduino-libraries/NTPClient @ ^3.2
